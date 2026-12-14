@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f9fb;
+  --foreground: #454547;
+  --norden-blue: #006eb6;
+  --norden-blue-dark: #005894;
+  --norden-navy: #385988;
+  --norden-ice: #eef5fb;
+  --norden-border: #dce4ec;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-norden: var(--norden-blue);
+  --color-norden-dark: var(--norden-blue-dark);
+  --color-norden-navy: var(--norden-navy);
+  --font-display: var(--font-raleway), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-raleway), ui-sans-serif, system-ui, sans-serif;
+}
