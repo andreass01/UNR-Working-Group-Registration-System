@@ -1,6 +1,6 @@
 # UNR Working Groups Registration
 
-A lightweight working-group registration and capacity-management web app built for the **Nordic Youth Council (UNR) Yearly Session**. Designed with Nordic Co-operation visual identity (Norden Blue, the Nordic Council Swan emblem, Raleway & Open Sans typography) and backed by atomic SQL capacity checks to prevent overbooking.
+A lightweight working-group registration and capacity-management web app built for the **Nordic Youth Council (UNR) Yearly Session**.
 
 ## Features
 
